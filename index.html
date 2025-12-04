@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Hotel System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Hotel Management System</h1>
+
+    <!-- LOGIN -->
+    <section>
+        <h2>Login</h2>
+        <input id="loginEmail" placeholder="Email">
+        <input id="loginPass" placeholder="Password" type="password">
+        <button onclick="login()">Login</button>
+    </section>
+
+    <!-- ROOMS -->
+    <section>
+        <h2>Rooms</h2>
+        <button onclick="showRooms()">Show Rooms</button>
+        <div id="roomList"></div>
+    </section>
+
+    <!-- BOOKING -->
+    <section>
+        <h2>Book Room</h2>
+        <input id="roomNum" placeholder="Room Number">
+        <input id="guestName" placeholder="Guest Name">
+        <button onclick="bookRoom()">Book</button>
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+        <h2>Contact</h2>
+        <input id="contactName" placeholder="Your Name">
+        <input id="contactMsg" placeholder="Message">
+        <button onclick="sendMsg()">Send</button>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
